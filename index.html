@@ -80,7 +80,7 @@ section{padding:clamp(76px,9vw,130px) 0}
 </main><a class="fab of" data-m="quero agendar uma avaliação." href="https://wa.me/5534996802760" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
 <script>
 document.querySelectorAll('[data-m]').forEach(a=>a.href='https://wa.me/5534996802760?text='+encodeURIComponent('Olá, Dr. Tarso! Vim pelo site. '+a.dataset.m[0].toUpperCase()+a.dataset.m.slice(1)));
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:0,rootMargin:'99999px 0px -6% 0px'});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
 const fb=document.querySelector('.fab');new IntersectionObserver(e=>fb.classList.toggle('of',e[0].isIntersecting)).observe(document.querySelector('.hero .ac'));
 // radiografia: a linha passeia uma vez sozinha; o toque assume o controle
 const fi=document.getElementById('fi'),ra=fi.querySelector('input'),po=v=>{fi.style.setProperty('--x',v+'%');fi.querySelector('#ka rect').setAttribute('width',v*6);fi.querySelector('#kd rect').setAttribute('x',v*6)};let meu=0;ra.oninput=()=>{meu=1;po(ra.value)};po(ra.value);
